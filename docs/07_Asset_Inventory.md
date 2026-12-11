@@ -1,0 +1,7 @@
+# 07 Asset Inventory
+| Asset | Used in | Source | Licence / terms | Date |
+|---|---|---|---|---|
+| Voice track (Narrator "George", Monkey "Jessica", Crocodile "Roger", Wife "Laura") | EP01 animatic v002 | vidIQ voiceover (dialogue), job d3ee7602 | Generated via owner's vidIQ account; check vidIQ terms before final publish | 2026-12-11 |
+| Music "storybook bansuri/tabla" 86.5 s | EP01 animatic v002 | vidIQ music (Lyria), id a5ff7d38 | vidIQ: original, royalty-free | 2026-12-11 |
+| SFX: bird chirp, pop, cartoon splat, liquid splash, whoosh, chime | EP01 animatic v002 | vidIQ sound-effect library | vidIQ library terms | 2026-12-11 |
+| River ambience | EP01 animatic v002 | Synthesised with FFmpeg (filtered brown noise) | Own | 2026-12-11 |
