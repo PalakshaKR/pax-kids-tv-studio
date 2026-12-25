@@ -1,0 +1,1 @@
+ffmpeg -v error -y -framerate 24 -i $1 -i audio/mix.wav -c:v libx264 -crf ${3:-18} -preset slow -pix_fmt yuv420p -vf "scale=in_range=pc:out_range=tv:out_color_matrix=bt709" -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 256k -movflags +faststart -t 12 $2
