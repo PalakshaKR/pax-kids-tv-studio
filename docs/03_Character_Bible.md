@@ -38,9 +38,9 @@ Shared style for this cast: stylized storybook 3D, big readable eyes, rounded ch
 
 ---
 
-# Channel cast (v001, awaiting owner's approval)
+# Channel cast (v001, designs approved by owner 2026-12-25)
 Used across episodes when a story needs them. Names Paxy and Prag come from the owner; personality, voice and motion notes are proposals.
-Sheets are in the project files at `characters/sheets/` (2D and 3D for each, plus size line-ups). The 3D sheets are AI-made design targets, not Blender renders. Model from them only after approval.
+Sheets are in the project files at `characters/sheets/` (2D and 3D for each, plus size line-ups). The 3D sheets are AI-made design targets, not Blender renders. Use them as the modelling reference.
 Colours are sampled from the 2D sheets.
 
 ## Paxy (channel host, recurring)
