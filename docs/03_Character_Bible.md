@@ -35,3 +35,65 @@ Shared style for this cast: stylized storybook 3D, big readable eyes, rounded ch
 - **Voice**: sing-song and dramatic.
 - **Motion refs**: big comic gestures, the over-the-top "faint" flop (SH070), eyes narrowing when she gets the idea (SH060).
 - **Rig**: same as Crocodile.
+
+---
+
+# Channel cast (v001, awaiting owner's approval)
+Used across episodes when a story needs them. Names Paxy and Prag come from the owner; personality, voice and motion notes are proposals.
+Sheets are in the project files at `characters/sheets/` (2D and 3D for each, plus size line-ups). The 3D sheets are AI-made design targets, not Blender renders. Model from them only after approval.
+Colours are sampled from the 2D sheets.
+
+## Paxy (channel host, recurring)
+- **Species**: boy.
+- **Proportions**: about 3 heads tall; the tallest of the cast.
+- **Colours**: hair `#66180E`, skin `#FFC595`, hoodie `#E01312`, drawstrings, laces `#FBB60B`, shorts `#2167B0`, eyes `#35880B`.
+- **Face**: round face, thick dark eyebrows, big round green eyes, small button nose, rosy cheeks, visible ears.
+- **Outfit**: red hoodie with front pocket and yellow drawstrings, blue cuffed shorts, white socks, red and white sneakers with yellow laces.
+- **Personality**: adventurous, brave, playful; first to say "let's go!".
+- **Voice**: bright and energetic.
+- **Motion refs**: bouncy run, big arm waves, jumps when excited.
+- **Rig**: humanoid: Mixamo or Rigify, face shape keys (happy, laugh, surprised, sad, thinking, wink, talk).
+
+## Prag (channel host, recurring)
+- **Species**: girl.
+- **Proportions**: about 3 heads tall; slightly shorter than Paxy, bow included.
+- **Colours**: hair `#78280C`, skin `#FFCD96`, bow, headband `#FF62C9`, t-shirt `#FF3DAD`, dungarees `#AF7BE9`, eyes `#307B1B`.
+- **Face**: round face, soft dark eyebrows, big round green eyes with outer lashes, rosy cheeks.
+- **Outfit**: pink T-shirt with white cuffs, lilac dungaree shorts (never a skirt) with two yellow buttons, pink headband with big bow, white socks, pink sneakers.
+- **Personality**: creative, caring, full of clever questions.
+- **Voice**: warm, clear and curious.
+- **Motion refs**: skips, twirls, tilts her head when thinking.
+- **Rig**: humanoid: Mixamo or Rigify plus a few hair and bow bones, same face shape keys as Paxy.
+
+## The Cat (recurring, name to be chosen)
+- **Species**: kitten, walks on four legs.
+- **Proportions**: about 2 heads tall; a little under half Paxy's height.
+- **Colours**: fur `#7A85A7`, stripes `#475171`, white fur `#F8F2EE`, ears `#FF928D`, eyes `#F4950C`, collar `#772591`.
+- **Face**: big golden eyes, tiny pink nose, short whiskers, large ears, dark forehead stripes.
+- **Outfit**: purple collar with one golden bell.
+- **Personality**: curious, cheeky, sleepy.
+- **Voice**: small meows and purrs.
+- **Motion refs**: sneaks, pounces, stretches, curls up to nap.
+- **Rig**: Rigify quadruped plus tail chain; face shape keys (happy, laugh, surprised, sad, curious, sleepy).
+
+## The Dog (recurring, name to be chosen)
+- **Species**: puppy, walks on four legs.
+- **Proportions**: about 2 heads tall; about half Paxy's height, stockier than the cat.
+- **Colours**: fur `#F29E3B`, ears, eye patch `#783211`, cream fur `#FFF3D4`, nose `#4A2418`, collar `#1175D6`, tag `#FFD426`.
+- **Face**: big brown eyes, dark nose, long floppy ears, brown patch around HIS LEFT eye only (viewer's right from the front).
+- **Outfit**: blue collar with a round yellow tag; likes a red ball.
+- **Personality**: loyal, bouncy, brave, always hungry.
+- **Voice**: happy little barks.
+- **Motion refs**: galloping run, play bow, tail always wagging.
+- **Rig**: Rigify quadruped plus ear, tongue and tail bones; face shape keys (happy, laugh, surprised, sad, curious, proud).
+
+## The Butterfly (recurring, name to be chosen)
+- **Species**: butterfly, based on the channel cover.
+- **Proportions**: big round head, tiny arms and feet; about a third of Paxy's height on screen (cartoon scale).
+- **Colours**: head `#FFDF2C`, body `#FFAB10`, wing edge `#FF6E0B`, wing centre `#FFDA27`, wing dots `#FFE338`, cheeks `#FF8578`.
+- **Face**: large black eyes with white highlights, rosy cheeks, two curled antennae with ball tips.
+- **Outfit**: none; wings are orange with yellow centres and dots, same pattern on both sides.
+- **Personality**: gentle, wise, guides the kids.
+- **Voice**: light and soft.
+- **Motion refs**: hovers with a soft bob, flap loop, points the way.
+- **Rig**: custom rig: 2 bones per wing, antenna chains; face shape keys (happy, laugh, surprised, sad, thinking, shy).
